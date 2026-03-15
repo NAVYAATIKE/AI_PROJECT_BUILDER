@@ -1,7 +1,149 @@
 # 🤖 AI Project Builder
 
 An AI-powered application that automatically generates **complete software project templates** from a simple prompt.
-Users can enter a project idea and the system will generate:
+Users can describe a project idea, and the system generates **project architecture, folder structure, backend code, frontend code, documentation, and setup instructions** instantly.
+
+This project demonstrates the integration of **Generative AI with a full-stack Python application** using **FastAPI** and **Streamlit**.
+
+---
+
+## 🚀 Features
+
+* Generate complete software projects from a simple prompt
+* AI-generated:
+
+  * Project Architecture
+  * Folder Structure
+  * Backend Code
+  * Frontend Code
+  * Documentation
+  * Setup Instructions
+* Interactive UI for entering project ideas
+* Download generated project as a **ZIP file**
+* Clean and simple workflow
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python**
+* **FastAPI** – Backend API
+* **Streamlit** – Frontend UI
+* **Google Gemini AI** – Project generation
+* **Pydantic** – Request validation
+* **Requests** – API communication
+* **Zipfile & OS** – File generation and download
+
+---
+
+## 📁 Project Structure
+
+```
+ai-project-builder/
+│
+├── backend/
+│   ├── main.py
+│   ├── generator.py
+│
+├── frontend/
+│   ├── app.py
+│
+├── generated_projects/
+│
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/your-username/ai-project-builder.git
+cd ai-project-builder
+```
+
+### 2️⃣ Create Virtual Environment (Optional but Recommended)
+
+```bash
+python -m venv venv
+```
+
+Activate environment:
+
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+**Mac/Linux**
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+### 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ Running the Application
+
+### Start the FastAPI Backend
+
+```bash
+uvicorn backend.main:app --reload
+```
+
+Backend will run at:
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+### Start the Streamlit Frontend
+
+Open a new terminal and run:
+
+```bash
+streamlit run frontend/app.py
+```
+
+Frontend will open at:
+
+```
+http://localhost:8501
+```
+
+---
+
+## 💡 How It Works
+
+1. User enters a **project idea** in the Streamlit interface
+2. Frontend sends the prompt to the **FastAPI backend**
+3. Backend uses **Google Gemini AI** to generate project content
+4. Generated project details are displayed in the UI
+5. User can **download the generated project as a ZIP file**
+
+---
+
+## 📌 Example Prompt
+
+```
+Build a REST API for a todo application using Python and FastAPI
+```
+
+The AI will generate:
 
 * Project Architecture
 * Folder Structure
@@ -10,157 +152,41 @@ Users can enter a project idea and the system will generate:
 * Documentation
 * Setup Instructions
 
-The generated content can also be **downloaded as a ZIP file**, making it easy to start development instantly.
+---
 
+## 🎯 Future Improvements
 
+* Generate **multiple files instead of a single text output**
+* Support **multiple AI models**
+* Add **syntax-highlighted code blocks**
+* Deploy the application to **cloud platforms**
 
-# 🚀 Features
+---
 
-* Generate complete project structure using AI
-* AI-generated backend and frontend code
-* Automatic documentation and setup instructions
-* Download generated project as ZIP
-* Interactive UI built with Streamlit
-* Fast backend API using FastAPI
-* Clean and simple workflow
+## 
+-------Backend----------
+![alt text](<Screenshot 2026-03-15 102010.png>)
+![alt text](<Screenshot 2026-03-15 102029.png>)
+![alt text](<Screenshot 2026-03-15 102048.png>)
+--------Frontend---------
+![alt text](<Screenshot 2026-03-15 101537.png>)
+![alt text](<Screenshot 2026-03-15 101746.png>)
+![alt text](<Screenshot 2026-03-15 101757.png>)
+![alt text](<Screenshot 2026-03-15 101804.png>)
+![alt text](<Screenshot 2026-03-15 101814.png>)
+![alt text](<Screenshot 2026-03-15 101826.png>)
+![alt text](<Screenshot 2026-03-15 101837.png>)
+![alt text](<Screenshot 2026-03-15 101915.png>)
+![alt text](<Screenshot 2026-03-15 101957.png>)
 
 
 
-# 🏗️ Project Architecture
+## 👨‍💻 Author
 
-AI_Project_Builder
-│
-├── backend
-│   ├── main.py
-│   └── generator.py
-│
-├── frontend
-│   └── app.py
-│
-├── generated_projects
-│
-├── requirements.txt
-└── README.md
+**Navya Atike**
 
+AI & Python Enthusiast focused on building **AI-powered developer tools and full-stack applications**.
 
+---
 
-
-# ⚙️ Technologies Used
-
-* Python
-* FastAPI
-* Streamlit
-* Google Gemini AI
-* Requests
-* Pydantic
-* Zipfile
-
-
-
-# 🔄 Project Workflow
-
-1. User enters a **project idea** in the Streamlit interface.
-2. The prompt is sent to the **FastAPI backend**.
-3. Backend calls the **Gemini AI model** to generate the project content.
-4. The generated project details are displayed in the UI.
-5. User can **download the generated project as a ZIP file**.
-
-
-
-# 📦 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/ai-project-builder.git
-cd ai-project-builder
-
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-
-
-
-
-# ▶️ Running the Project
-
-Start the **FastAPI backend**:
-
-```bash
-uvicorn backend.main:app --reload
-```
-
-Start the **Streamlit frontend**:
-
-```bash
-streamlit run frontend/app.py
-```
-
-Open the application in your browser:
-
-
-http://localhost:8501
-```
-
-
-# 💡 Example Prompt
-
-
-Build a REST API for a Todo application using Python.
-
-
-The AI will generate:
-
-* Project architecture
-* Folder structure
-* Backend API code
-* Frontend code
-* Documentation
-* Setup instructions
-
-
-
-# 📥 Download Feature
-
-After generating the project:
-
-1. Click **Download Project as ZIP**
-2. The system packages the generated content
-3. The project is downloaded instantly
-
-
-
-# 🎯 Use Cases
-
-* Rapid project prototyping
-* Learning full-stack development
-* AI-assisted code generation
-* Developer productivity tools
-
-
-
-# 📌 Future Improvements
-
-* Generate multiple files instead of a single text output
-* Support multiple AI models
-* Add code syntax highlighting
-* Deploy the application on cloud
-
-# Screenshots
---------Backend--------
-
-
-
-# 👨‍💻 Author
-
-Developed by **Navya Atike**
-
-⭐ If you found this project helpful, consider **starring the repository**.
-
-
-
-![alt text](<Screenshot 2026-03-15 102029-1.png>)
-
-
+## ⭐ If you found this project useful, consider giving it a star!
