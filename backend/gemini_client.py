@@ -2,7 +2,7 @@ import google.generativeai as genai
 
 
 
-genai.configure(api_key="AIzaSyC86t-6Jr8jqEmVxMfXGgReA4tWWIYW_Ag")
+genai.configure(api_key="API_KEY")
 
 model = genai.GenerativeModel("gemini-2.5-flash")
 
